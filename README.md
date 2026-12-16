@@ -1,4 +1,4 @@
-# Aria — Multi-Platform AI Agent Automation
+# Arils — Multi-Platform AI Agent Automation
 
 ![aria logo](./logo-512.png)
 
@@ -17,9 +17,9 @@ Everything lives in one file per platform.
 | Platform | Entry point | Notes |
 | --- | --- | --- |
 | Android 11+ (API 30+) | `app.py` | Runs inside [Termux](https://f-droid.org/packages/com.termux/); root or wireless ADB |
-| Windows | `win.py` | Runs natively on the host |
-| macOS | `mac.py` | Runs natively on the host |
-| Linux | `lin.py` | Runs natively on the host |
+| Windows | 
+| macOS | 
+| Linux | 
 
 ## Requirements
 
@@ -59,13 +59,6 @@ python3 app.py --pair 12345 654321   # pair, then:
 python3 app.py --connect 5555
 ```
 
-### Windows, macOS and Linux
-
-```sh
-python3 win.py --web            # Windows
-python3 mac.py --web            # macOS
-python3 lin.py --web            # Linux
-```
 
 The same flags (`--web`, `--headless --input "..."`, `--selftest`) are accepted
 on every platform entry point.
